@@ -1,0 +1,22 @@
+{
+  "name": "Cool Tech - Theme 17",
+  "dataColors": ["#0D47A1","#00ACC1","#CDDC39","#FFFFFF","#212121","#FFC000","#FF4081","#1976D2"],
+  "bad": "#FFE5D5",
+  "neutral": "#F0F0F0",
+  "good": "#D5FFF0",
+  "textClasses": {
+    "label":{"color":"#212121","fontFace":"Calibri"},
+    "callout":{"fontFace":"Calibri","fontSize":16},
+    "title":{"fontFace":"Calibri","fontSize":13},
+    "header":{"fontFace":"Calibri"}
+  },
+  "visualStyles": {
+    "*":{"*":{
+      "outspacePane":[{"backgroundColor":{"solid":{"color":"#FFFFFF"}},"titleSize":13}],
+      "filterCard":[
+        {"$id":"Available","backgroundColor":{"solid":{"color":"#FFFFFF"}},"transparency":0},
+        {"$id":"Applied","backgroundColor":{"solid":{"color":"#0D47A1"}},"foregroundColor":{"solid":{"color":"#FFFFFF"}},"transparency":0}
+      ]
+    }}
+  }
+}

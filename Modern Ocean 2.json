@@ -1,0 +1,22 @@
+{
+  "name": "Modern Ocean 2 - Theme 21",
+  "dataColors": ["#006064","#00B8D4","#FF6F61","#F0F7FA","#263238","#FFC000","#FF4081","#1976D2"],
+  "bad": "#FFE5E0",
+  "neutral": "#F0F0F0",
+  "good": "#D5FFF0",
+  "textClasses": {
+    "label":{"color":"#263238","fontFace":"Calibri"},
+    "callout":{"fontFace":"Calibri","fontSize":16},
+    "title":{"fontFace":"Calibri","fontSize":13},
+    "header":{"fontFace":"Calibri"}
+  },
+  "visualStyles": {
+    "*":{"*":{
+      "outspacePane":[{"backgroundColor":{"solid":{"color":"#F0F7FA"}},"titleSize":13}],
+      "filterCard":[
+        {"$id":"Available","backgroundColor":{"solid":{"color":"#F0F7FA"}},"transparency":0},
+        {"$id":"Applied","backgroundColor":{"solid":{"color":"#006064"}},"foregroundColor":{"solid":{"color":"#FFFFFF"}},"transparency":0}
+      ]
+    }}
+  }
+}

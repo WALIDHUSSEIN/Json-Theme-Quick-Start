@@ -1,0 +1,22 @@
+{
+  "name": "Data Analytics Pro - Theme 13",
+  "dataColors": ["#3F51B5","#009688","#FFC107","#FDFDFD","#212121","#1976D2","#00BFA5","#8E24AA"],
+  "bad": "#FFF5D5",
+  "neutral": "#F0F0F0",
+  "good": "#D5FFE6",
+  "textClasses": {
+    "label": {"color":"#212121","fontFace":"Calibri"},
+    "callout":{"fontFace":"Calibri","fontSize":16},
+    "title":{"fontFace":"Calibri","fontSize":13},
+    "header":{"fontFace":"Calibri"}
+  },
+  "visualStyles": {
+    "*":{"*":{
+      "outspacePane":[{"backgroundColor":{"solid":{"color":"#FDFDFD"}},"titleSize":13}],
+      "filterCard":[
+        {"$id":"Available","backgroundColor":{"solid":{"color":"#FDFDFD"}},"transparency":0},
+        {"$id":"Applied","backgroundColor":{"solid":{"color":"#3F51B5"}},"foregroundColor":{"solid":{"color":"#FFFFFF"}},"transparency":0}
+      ]
+    }}
+  }
+}

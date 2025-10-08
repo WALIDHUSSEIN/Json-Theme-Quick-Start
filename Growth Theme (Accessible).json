@@ -1,0 +1,24 @@
+{
+  "name": "Growth Theme - Theme 4",
+  "dataColors": ["#2E7D32","#0288D1","#FFB300","#F9FAFB","#263238","#049570","#FFC000","#E92F42"],
+  "bad": "#FFF5D5",
+  "neutral": "#F0F0F0",
+  "good": "#E6FEF8",
+  "textClasses": {
+    "label": {"color": "#263238","fontFace":"Calibri"},
+    "callout": {"fontFace":"Calibri","fontSize":16},
+    "title": {"fontFace":"Calibri","fontSize":13},
+    "header": {"fontFace":"Calibri"}
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "outspacePane":[{"backgroundColor":{"solid":{"color":"#F9FAFB"}},"titleSize":13}],
+        "filterCard":[
+          {"$id":"Available","backgroundColor":{"solid":{"color":"#F9FAFB"}},"transparency":0},
+          {"$id":"Applied","backgroundColor":{"solid":{"color":"#0288D1"}},"foregroundColor":{"solid":{"color":"#FFFFFF"}},"transparency":0}
+        ]
+      }
+    }
+  }
+}

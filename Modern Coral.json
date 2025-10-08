@@ -1,0 +1,22 @@
+{
+  "name": "Modern Coral - Theme 16",
+  "dataColors": ["#FF6F61","#1A237E","#00B8D4","#F5F5F5","#212121","#FFC000","#FF4081","#8E24AA"],
+  "bad": "#FFE5E0",
+  "neutral": "#F0F0F0",
+  "good": "#D5FFF0",
+  "textClasses": {
+    "label":{"color":"#212121","fontFace":"Calibri"},
+    "callout":{"fontFace":"Calibri","fontSize":16},
+    "title":{"fontFace":"Calibri","fontSize":13},
+    "header":{"fontFace":"Calibri"}
+  },
+  "visualStyles": {
+    "*":{"*":{
+      "outspacePane":[{"backgroundColor":{"solid":{"color":"#F5F5F5"}},"titleSize":13}],
+      "filterCard":[
+        {"$id":"Available","backgroundColor":{"solid":{"color":"#F5F5F5"}},"transparency":0},
+        {"$id":"Applied","backgroundColor":{"solid":{"color":"#1A237E"}},"foregroundColor":{"solid":{"color":"#FFFFFF"}},"transparency":0}
+      ]
+    }}
+  }
+}

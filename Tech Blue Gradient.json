@@ -1,0 +1,22 @@
+{
+  "name": "Tech Blue Gradient - Theme 8",
+  "dataColors": ["#1976D2","#42A5F5","#80CBC4","#F5F5F5","#333333","#FFC000","#FF4081","#00BFA5"],
+  "bad": "#FFE5D5",
+  "neutral": "#F0F0F0",
+  "good": "#D5F0FF",
+  "textClasses": {
+    "label": {"color":"#333333","fontFace":"Calibri"},
+    "callout":{"fontFace":"Calibri","fontSize":16},
+    "title":{"fontFace":"Calibri","fontSize":13},
+    "header":{"fontFace":"Calibri"}
+  },
+  "visualStyles": {
+    "*":{"*":{
+      "outspacePane":[{"backgroundColor":{"solid":{"color":"#F5F5F5"}},"titleSize":13}],
+      "filterCard":[
+        {"$id":"Available","backgroundColor":{"solid":{"color":"#F5F5F5"}},"transparency":0},
+        {"$id":"Applied","backgroundColor":{"solid":{"color":"#1976D2"}},"foregroundColor":{"solid":{"color":"#FFFFFF"}},"transparency":0}
+      ]
+    }}
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Vibrant Insights - Theme 14",
+  "dataColors": ["#D81B60","#8E24AA","#00ACC1","#F3F3F3","#212121","#FFC000","#FF4081","#00BFA5"],
+  "bad": "#FFE5F0",
+  "neutral": "#F5F5F5",
+  "good": "#D5FFF0",
+  "textClasses": {
+    "label": {"color":"#212121","fontFace":"Calibri"},
+    "callout":{"fontFace":"Calibri","fontSize":16},
+    "title":{"fontFace":"Calibri","fontSize":13},
+    "header":{"fontFace":"Calibri"}
+  },
+  "visualStyles": {
+    "*":{"*":{
+      "outspacePane":[{"backgroundColor":{"solid":{"color":"#F3F3F3"}},"titleSize":13}],
+      "filterCard":[
+        {"$id":"Available","backgroundColor":{"solid":{"color":"#F3F3F3"}},"transparency":0},
+        {"$id":"Applied","backgroundColor":{"solid":{"color":"#D81B60"}},"foregroundColor":{"solid":{"color":"#FFFFFF"}},"transparency":0}
+      ]
+    }}
+  }
+}

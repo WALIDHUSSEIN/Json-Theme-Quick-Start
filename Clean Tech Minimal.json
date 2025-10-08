@@ -1,0 +1,22 @@
+{
+  "name": "Clean Tech Minimal - Theme 15",
+  "dataColors": ["#1A237E","#00BCD4","#CDDC39","#FFFFFF","#212121","#FFC000","#1976D2","#8E24AA"],
+  "bad": "#FFE5D5",
+  "neutral": "#F0F0F0",
+  "good": "#D5FFF0",
+  "textClasses": {
+    "label": {"color":"#212121","fontFace":"Calibri"},
+    "callout":{"fontFace":"Calibri","fontSize":16},
+    "title":{"fontFace":"Calibri","fontSize":13},
+    "header":{"fontFace":"Calibri"}
+  },
+  "visualStyles": {
+    "*":{"*":{
+      "outspacePane":[{"backgroundColor":{"solid":{"color":"#FFFFFF"}},"titleSize":13}],
+      "filterCard":[
+        {"$id":"Available","backgroundColor":{"solid":{"color":"#FFFFFF"}},"transparency":0},
+        {"$id":"Applied","backgroundColor":{"solid":{"color":"#1A237E"}},"foregroundColor":{"solid":{"color":"#FFFFFF"}},"transparency":0}
+      ]
+    }}
+  }
+}

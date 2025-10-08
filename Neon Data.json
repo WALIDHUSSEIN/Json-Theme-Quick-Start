@@ -1,0 +1,22 @@
+{
+  "name": "Neon Data - Theme 20",
+  "dataColors": ["#00FFAB","#FF00FF","#00B0FF","#121212","#FFFFFF","#FFC000","#FF4081","#8E24AA"],
+  "bad": "#FFE5FF",
+  "neutral": "#F0F0F0",
+  "good": "#D5FFF0",
+  "textClasses": {
+    "label":{"color":"#FFFFFF","fontFace":"Calibri"},
+    "callout":{"fontFace":"Calibri","fontSize":16},
+    "title":{"fontFace":"Calibri","fontSize":13},
+    "header":{"fontFace":"Calibri"}
+  },
+  "visualStyles": {
+    "*":{"*":{
+      "outspacePane":[{"backgroundColor":{"solid":{"color":"#121212"}},"titleSize":13}],
+      "filterCard":[
+        {"$id":"Available","backgroundColor":{"solid":{"color":"#121212"}},"transparency":0},
+        {"$id":"Applied","backgroundColor":{"solid":{"color":"#00FFAB"}},"foregroundColor":{"solid":{"color":"#121212"}},"transparency":0}
+      ]
+    }}
+  }
+}

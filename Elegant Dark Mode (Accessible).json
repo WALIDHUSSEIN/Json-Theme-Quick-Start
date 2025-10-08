@@ -1,0 +1,24 @@
+{
+  "name": "Elegant Dark Mode - Theme 5",
+  "dataColors": ["#121212","#1E88E5","#8E24AA","#424242","#FFFFFF","#FFC000","#FF4081","#00BFA5"],
+  "bad": "#FFCDD2",
+  "neutral": "#BDBDBD",
+  "good": "#B9F6CA",
+  "textClasses": {
+    "label": {"color": "#FFFFFF","fontFace":"Calibri"},
+    "callout": {"fontFace":"Calibri","fontSize":16},
+    "title": {"fontFace":"Calibri","fontSize":13},
+    "header": {"fontFace":"Calibri"}
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "outspacePane":[{"backgroundColor":{"solid":{"color":"#121212"}},"titleSize":13}],
+        "filterCard":[
+          {"$id":"Available","backgroundColor":{"solid":{"color":"#424242"}},"transparency":0},
+          {"$id":"Applied","backgroundColor":{"solid":{"color":"#1E88E5"}},"foregroundColor":{"solid":{"color":"#FFFFFF"}},"transparency":0}
+        ]
+      }
+    }
+  }
+}

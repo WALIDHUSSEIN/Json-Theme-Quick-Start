@@ -1,0 +1,24 @@
+{
+  "name": "Corporate Blue - Theme 1",
+  "dataColors": ["#1A73E8","#185ABC","#00897B","#F1F3F4","#202124","#FFC000","#FF9800","#E92F42"],
+  "bad": "#FDE8EA",
+  "neutral": "#FFF5D5",
+  "good": "#E6FEF8",
+  "textClasses": {
+    "label": {"color": "#202124","fontFace":"Calibri"},
+    "callout": {"fontFace":"Calibri","fontSize":16},
+    "title": {"fontFace":"Calibri","fontSize":13},
+    "header": {"fontFace":"Calibri"}
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "outspacePane":[{"backgroundColor":{"solid":{"color":"#F1F3F4"}},"titleSize":13}],
+        "filterCard":[
+          {"$id":"Available","backgroundColor":{"solid":{"color":"#F1F3F4"}},"transparency":0},
+          {"$id":"Applied","backgroundColor":{"solid":{"color":"#185ABC"}},"foregroundColor":{"solid":{"color":"#FFFFFF"}},"transparency":0}
+        ]
+      }
+    }
+  }
+}

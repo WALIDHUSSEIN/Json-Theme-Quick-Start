@@ -1,0 +1,22 @@
+{
+  "name": "Elegant Corporate Gray - Theme 10",
+  "dataColors": ["#424242","#607D8B","#B3E5FC","#ECEFF1","#FFB74D","#FFC000","#1976D2","#00BFA5"],
+  "bad": "#FFF5D5",
+  "neutral": "#F5F5F5",
+  "good": "#E6F5F8",
+  "textClasses": {
+    "label": {"color":"#424242","fontFace":"Calibri"},
+    "callout":{"fontFace":"Calibri","fontSize":16},
+    "title":{"fontFace":"Calibri","fontSize":13},
+    "header":{"fontFace":"Calibri"}
+  },
+  "visualStyles": {
+    "*":{"*":{
+      "outspacePane":[{"backgroundColor":{"solid":{"color":"#ECEFF1"}},"titleSize":13}],
+      "filterCard":[
+        {"$id":"Available","backgroundColor":{"solid":{"color":"#ECEFF1"}},"transparency":0},
+        {"$id":"Applied","backgroundColor":{"solid":{"color":"#424242"}},"foregroundColor":{"solid":{"color":"#FFFFFF"}},"transparency":0}
+      ]
+    }}
+  }
+}

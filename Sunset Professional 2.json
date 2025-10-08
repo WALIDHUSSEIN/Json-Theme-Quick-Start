@@ -1,0 +1,22 @@
+{
+  "name": "Sunset Professional 2 - Theme 22",
+  "dataColors": ["#283593","#D32F2F","#FF7043","#FFF8E1","#212121","#FFC000","#FF4081","#1976D2"],
+  "bad": "#FFE5E0",
+  "neutral": "#F5F5F5",
+  "good": "#D5FFF0",
+  "textClasses": {
+    "label":{"color":"#212121","fontFace":"Calibri"},
+    "callout":{"fontFace":"Calibri","fontSize":16},
+    "title":{"fontFace":"Calibri","fontSize":13},
+    "header":{"fontFace":"Calibri"}
+  },
+  "visualStyles": {
+    "*":{"*":{
+      "outspacePane":[{"backgroundColor":{"solid":{"color":"#FFF8E1"}},"titleSize":13}],
+      "filterCard":[
+        {"$id":"Available","backgroundColor":{"solid":{"color":"#FFF8E1"}},"transparency":0},
+        {"$id":"Applied","backgroundColor":{"solid":{"color":"#283593"}},"foregroundColor":{"solid":{"color":"#FFFFFF"}},"transparency":0}
+      ]
+    }}
+  }
+}

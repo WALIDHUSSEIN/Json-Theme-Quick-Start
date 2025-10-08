@@ -1,0 +1,22 @@
+{
+  "name": "Green Growth - Theme 9",
+  "dataColors": ["#2E7D32","#AED581","#FBC02D","#F9FAF9","#212121","#049570","#FFC000","#E92F42"],
+  "bad": "#FFF5D5",
+  "neutral": "#F0F0F0",
+  "good": "#D5FFE6",
+  "textClasses": {
+    "label": {"color":"#212121","fontFace":"Calibri"},
+    "callout":{"fontFace":"Calibri","fontSize":16},
+    "title":{"fontFace":"Calibri","fontSize":13},
+    "header":{"fontFace":"Calibri"}
+  },
+  "visualStyles": {
+    "*":{"*":{
+      "outspacePane":[{"backgroundColor":{"solid":{"color":"#F9FAF9"}},"titleSize":13}],
+      "filterCard":[
+        {"$id":"Available","backgroundColor":{"solid":{"color":"#F9FAF9"}},"transparency":0},
+        {"$id":"Applied","backgroundColor":{"solid":{"color":"#2E7D32"}},"foregroundColor":{"solid":{"color":"#FFFFFF"}},"transparency":0}
+      ]
+    }}
+  }
+}

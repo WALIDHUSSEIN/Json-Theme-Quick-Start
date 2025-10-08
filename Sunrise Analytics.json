@@ -1,0 +1,22 @@
+{
+  "name": "Sunrise Analytics - Theme 18",
+  "dataColors": ["#FF9800","#009688","#3F51B5","#FFF8E1","#263238","#FFC000","#FF4081","#00BFA5"],
+  "bad": "#FFEFD5",
+  "neutral": "#F5F5F5",
+  "good": "#D5FFF0",
+  "textClasses": {
+    "label":{"color":"#263238","fontFace":"Calibri"},
+    "callout":{"fontFace":"Calibri","fontSize":16},
+    "title":{"fontFace":"Calibri","fontSize":13},
+    "header":{"fontFace":"Calibri"}
+  },
+  "visualStyles": {
+    "*":{"*":{
+      "outspacePane":[{"backgroundColor":{"solid":{"color":"#FFF8E1"}},"titleSize":13}],
+      "filterCard":[
+        {"$id":"Available","backgroundColor":{"solid":{"color":"#FFF8E1"}},"transparency":0},
+        {"$id":"Applied","backgroundColor":{"solid":{"color":"#3F51B5"}},"foregroundColor":{"solid":{"color":"#FFFFFF"}},"transparency":0}
+      ]
+    }}
+  }
+}
